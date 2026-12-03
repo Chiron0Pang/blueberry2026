@@ -29,6 +29,7 @@ function updatePayrollCalculator(language){
 
 const FARM_TRANSLATIONS = {
   en: {
+    "🧼 清潔雙手地區":"🧼 Handwashing area","只供清潔雙手，嚴禁飲用！請只使用經確認安全的洗手用水。":"For handwashing only. Do not drink! Use only water confirmed safe for handwashing.","📸 清潔雙手地區實拍":"📸 Handwashing area photo",
     "📸 交桶區實拍位置":"📸 Bucket hand-in station",
     "❌ 不合格果桶（嚴禁混入雜物及壞果）":"❌ Unacceptable bucket (No debris or bad fruit)","桶內只能有全藍、果皮完整的好果，不得混入葉子、枝梗、紅果、綠果、爛果或其他不合格果實。交桶前必須檢查清楚。":"The bucket must contain only fully blue berries with intact skins. Do not mix in leaves, stems, red or green berries, rotten fruit or other rejected berries. Check your bucket before handing it in.","📸 不合格果桶實拍示範":"📸 Example of an unacceptable bucket",
     "❌ 起皺果實（輕微起皺也不要）":"❌ Wrinkled fruit (Reject even slight wrinkling)","果實表面只要出現皺紋或皺縮，即使只是輕微起皺、果實已全藍，也不要採摘或放入採果桶。":"Do not pick or place berries with any wrinkles or shrivelling in the bucket, even if the wrinkles are slight and the fruit is fully blue.","📸 起皺不合格果實示範":"📸 Example of rejected wrinkled fruit",
@@ -45,6 +46,7 @@ const FARM_TRANSLATIONS = {
     "🚜 常規農場工作守則":"🚜 General Farm Work Rules","請絕對聽從管理人員的合理指示。":"Follow all reasonable instructions given by management.","工作時間內需保持積極、認編的工作態度。":"Maintain a positive and responsible attitude while working.","請準時到達規定的農場（採果區域）集合，切勿遲到。":"Arrive on time at the designated farm/picking area. Do not be late.","成績與品質要求：":"Performance and quality requirements:","所有人的採收成績與品質均需盡量做到最好。成績欠佳或工作態度欠佳者，將面臨被停工及請離開的風險。":"Everyone is expected to maintain the best picking performance and quality they reasonably can. Poor performance or an unsatisfactory work attitude may result in suspension from work or being asked to leave.","📍 農場導航與介紹影片 (Farm Directory)":"📍 Farm Directions and Introduction Videos","澳洲":"Australia","🗺️ Google 導航地圖":"🗺️ Google Maps","🚙 Waze 導航":"🚙 Waze Navigation","▶️ 導航影片":"▶️ Directions Video","3. Ravensbourne Farm (經理場)":"3. Ravensbourne Farm (Manager's Farm)","請嚴格遵守農場守則 • 違規者將面臨即時離場處分":"Please follow all farm rules • Breaches may result in immediate removal from the work area"
   },
   "zh-CN": {
+    "🧼 清潔雙手地區":"🧼 清洁双手地区","只供清潔雙手，嚴禁飲用！請只使用經確認安全的洗手用水。":"只供清洁双手，严禁饮用！请只使用经确认安全的洗手用水。","📸 清潔雙手地區實拍":"📸 清洁双手地区实拍",
     "📸 交桶區實拍位置":"📸 交桶区实拍位置",
     "❌ 不合格果桶（嚴禁混入雜物及壞果）":"❌ 不合格果桶（严禁混入杂物及坏果）","桶內只能有全藍、果皮完整的好果，不得混入葉子、枝梗、紅果、綠果、爛果或其他不合格果實。交桶前必須檢查清楚。":"桶内只能有全蓝、果皮完整的好果，不得混入叶子、枝梗、红果、绿果、烂果或其他不合格果实。交桶前必须检查清楚。","📸 不合格果桶實拍示範":"📸 不合格果桶实拍示范",
     "❌ 起皺果實（輕微起皺也不要）":"❌ 起皱果实（轻微起皱也不要）","果實表面只要出現皺紋或皺縮，即使只是輕微起皺、果實已全藍，也不要採摘或放入採果桶。":"果实表面只要出现皱纹或皱缩，即使只是轻微起皱、果实已全蓝，也不要采摘或放入采果桶。","📸 起皺不合格果實示範":"📸 起皱不合格果实示范",
@@ -53,6 +55,7 @@ const FARM_TRANSLATIONS = {
     "🌐 翻譯":"🌐 翻译","農場員工重要資訊公告":"农场员工重要信息公告","請全體工作人員務必仔細閱讀並遵守以下規範":"请所有工作人员务必仔细阅读并遵守以下规定","各位請注意":"各位请注意","請嚴格遵守農場守則":"请严格遵守农场规则","工資":"工资","發放":"发放","週":"周","請":"请","農場":"农场","採果":"采果","規則":"规则","嚴禁":"严禁","場內":"场内","藍莓":"蓝莓","包裝":"包装","注意事項":"注意事项","導航":"导航","影片":"视频","洗手間":"洗手间","關燈":"关灯","車":"车","經理場":"经理场","離場":"离场","開除":"解雇","員工":"员工","資訊":"信息","壞果":"坏果","爛果":"烂果","標準":"标准","紅/綠果":"红/绿果","採摘":"采摘","工作守則":"工作规则","管理層":"管理层","電子煙":"电子烟","太陽眼鏡":"太阳眼镜","週一":"周一","星期一":"星期一","下週一":"下周一","繁體中文":"繁体中文"
   },
   ja: {
+    "🧼 清潔雙手地區":"🧼 手洗い場","只供清潔雙手，嚴禁飲用！請只使用經確認安全的洗手用水。":"手洗い専用、飲用禁止！手洗いに安全であることが確認された水のみ使用してください。","📸 清潔雙手地區實拍":"📸 手洗い場の写真",
     "📸 交桶區實拍位置":"📸 バケツ提出場所の写真",
     "❌ 不合格果桶（嚴禁混入雜物及壞果）":"❌ 不合格のバケツ（異物・傷んだ実は禁止）","桶內只能有全藍、果皮完整的好果，不得混入葉子、枝梗、紅果、綠果、爛果或其他不合格果實。交桶前必須檢查清楚。":"バケツには全体が青く、皮に傷がない良品だけを入れてください。葉、枝、赤い実、緑の実、腐った実などの不合格品を混ぜないでください。提出前に必ず確認してください。","📸 不合格果桶實拍示範":"📸 不合格のバケツの実例",
     "❌ 起皺果實（輕微起皺也不要）":"❌ しわのある果実（軽いしわも不可）","果實表面只要出現皺紋或皺縮，即使只是輕微起皺、果實已全藍，也不要採摘或放入採果桶。":"表面にしわや縮みがある果実は、わずかなしわでも、全体が青くても収穫したりバケツに入れたりしないでください。","📸 起皺不合格果實示範":"📸 しわのある不合格果実の例",
@@ -191,6 +194,7 @@ const FARM_TRANSLATIONS = {
     "請嚴格遵守農場守則 • 違規者將面臨即時離場處分":"農場のルールを必ず守ってください • 違反した場合、直ちに退場を求められることがあります"
   },
   ko: {
+    "🧼 清潔雙手地區":"🧼 손 씻는 구역","只供清潔雙手，嚴禁飲用！請只使用經確認安全的洗手用水。":"손 씻기 전용, 음용 금지! 손 씻기에 안전하다고 확인된 물만 사용하세요.","📸 清潔雙手地區實拍":"📸 손 씻는 구역 실제 사진",
     "📸 交桶區實拍位置":"📸 수확통 제출 장소 실제 사진",
     "❌ 不合格果桶（嚴禁混入雜物及壞果）":"❌ 불합격 수확통 (이물질 및 불량 과실 금지)","桶內只能有全藍、果皮完整的好果，不得混入葉子、枝梗、紅果、綠果、爛果或其他不合格果實。交桶前必須檢查清楚。":"수확통에는 완전히 파랗고 껍질이 온전한 과실만 담으세요. 잎, 줄기, 빨간색·초록색 과실, 썩은 과실 등 불량 과실을 섞지 마세요. 제출 전에 반드시 확인하세요.","📸 不合格果桶實拍示範":"📸 불합격 수확통 실제 예시",
     "❌ 起皺果實（輕微起皺也不要）":"❌ 주름진 과실 (약간의 주름도 불가)","果實表面只要出現皺紋或皺縮，即使只是輕微起皺、果實已全藍，也不要採摘或放入採果桶。":"표면에 주름이나 쭈그러짐이 있으면 약간의 주름이라도, 완전히 파랗더라도 수확하거나 통에 넣지 마세요.","📸 起皺不合格果實示範":"📸 주름진 불합격 과실 예시",
