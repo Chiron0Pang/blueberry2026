@@ -29,6 +29,7 @@ function updatePayrollCalculator(language){
 
 const FARM_TRANSLATIONS = {
   en: {
+    "🚹 男士如廁注意：小便時請對準馬桶，嚴禁尿在地上或馬桶外。如不慎濺出，請立即清潔，保持洗手間衛生。":"🚹 Male restroom users: Aim into the toilet when urinating. Do not urinate on the floor or outside the toilet. Clean up any splashes immediately and keep the restroom hygienic.",
     "🚽 廁紙及洗手間清潔：使用後請沖走廁紙，或放入垃圾桶；不可把廁紙、紙筒或垃圾丟在地上。使用完畢請保持馬桶及地面清潔。":"🚽 Toilet paper and cleanliness: Flush used toilet paper or place it in the bin. Never leave toilet paper, cardboard rolls or rubbish on the floor. Keep the toilet and floor clean after use.","⚠️ 嚴禁站在馬桶或馬桶座上蹲廁：坐式馬桶應坐著使用。站上去容易滑倒、失去平衡，馬桶或座板也可能破裂，造成割傷、跌傷及嚴重受傷。":"⚠️ Never stand or squat on the toilet or toilet seat: Use a seated toilet while sitting. Standing on it may lead to slipping, loss of balance, breakage of the bowl or seat, cuts, falls and serious injuries.","📸 洗手間不合格清潔示範":"📸 Example of unacceptable toilet cleanliness",
     "💧 飲水地區":"💧 Drinking water area","只供飲用，嚴禁用來清潔雙手！請保持飲水桶及出水口清潔。":"For drinking only. Do not wash your hands here! Keep the water container and outlet clean.","📸 飲水地區實拍":"📸 Drinking water area photo",
     "🧼 清潔雙手地區":"🧼 Handwashing area","只供清潔雙手，嚴禁飲用！請只使用經確認安全的洗手用水。":"For handwashing only. Do not drink! Use only water confirmed safe for handwashing.","📸 清潔雙手地區實拍":"📸 Handwashing area photo",
@@ -48,6 +49,7 @@ const FARM_TRANSLATIONS = {
     "🚜 常規農場工作守則":"🚜 General Farm Work Rules","請絕對聽從管理人員的合理指示。":"Follow all reasonable instructions given by management.","工作時間內需保持積極、認編的工作態度。":"Maintain a positive and responsible attitude while working.","請準時到達規定的農場（採果區域）集合，切勿遲到。":"Arrive on time at the designated farm/picking area. Do not be late.","成績與品質要求：":"Performance and quality requirements:","所有人的採收成績與品質均需盡量做到最好。成績欠佳或工作態度欠佳者，將面臨被停工及請離開的風險。":"Everyone is expected to maintain the best picking performance and quality they reasonably can. Poor performance or an unsatisfactory work attitude may result in suspension from work or being asked to leave.","📍 農場導航與介紹影片 (Farm Directory)":"📍 Farm Directions and Introduction Videos","澳洲":"Australia","🗺️ Google 導航地圖":"🗺️ Google Maps","🚙 Waze 導航":"🚙 Waze Navigation","▶️ 導航影片":"▶️ Directions Video","3. Ravensbourne Farm (經理場)":"3. Ravensbourne Farm (Manager's Farm)","請嚴格遵守農場守則 • 違規者將面臨即時離場處分":"Please follow all farm rules • Breaches may result in immediate removal from the work area"
   },
   "zh-CN": {
+    "🚹 男士如廁注意：小便時請對準馬桶，嚴禁尿在地上或馬桶外。如不慎濺出，請立即清潔，保持洗手間衛生。":"🚹 男士如厕注意：小便时请对准马桶，严禁尿在地上或马桶外。如不慎溅出，请立即清洁，保持洗手间卫生。",
     "🚽 廁紙及洗手間清潔：使用後請沖走廁紙，或放入垃圾桶；不可把廁紙、紙筒或垃圾丟在地上。使用完畢請保持馬桶及地面清潔。":"🚽 厕纸及洗手间清洁：使用后请冲走厕纸，或放入垃圾桶；不可把厕纸、纸筒或垃圾丢在地上。使用完毕请保持马桶及地面清洁。","⚠️ 嚴禁站在馬桶或馬桶座上蹲廁：坐式馬桶應坐著使用。站上去容易滑倒、失去平衡，馬桶或座板也可能破裂，造成割傷、跌傷及嚴重受傷。":"⚠️ 严禁站在马桶或马桶座上蹲厕：坐式马桶应坐着使用。站上去容易滑倒、失去平衡，马桶或座板也可能破裂，造成割伤、跌伤及严重受伤。","📸 洗手間不合格清潔示範":"📸 洗手间不合格清洁示范",
     "💧 飲水地區":"💧 饮水地区","只供飲用，嚴禁用來清潔雙手！請保持飲水桶及出水口清潔。":"只供饮用，严禁用来清洁双手！请保持饮水桶及出水口清洁。","📸 飲水地區實拍":"📸 饮水地区实拍",
     "🧼 清潔雙手地區":"🧼 清洁双手地区","只供清潔雙手，嚴禁飲用！請只使用經確認安全的洗手用水。":"只供清洁双手，严禁饮用！请只使用经确认安全的洗手用水。","📸 清潔雙手地區實拍":"📸 清洁双手地区实拍",
@@ -59,6 +61,7 @@ const FARM_TRANSLATIONS = {
     "🌐 翻譯":"🌐 翻译","農場員工重要資訊公告":"农场员工重要信息公告","請全體工作人員務必仔細閱讀並遵守以下規範":"请所有工作人员务必仔细阅读并遵守以下规定","各位請注意":"各位请注意","請嚴格遵守農場守則":"请严格遵守农场规则","工資":"工资","發放":"发放","週":"周","請":"请","農場":"农场","採果":"采果","規則":"规则","嚴禁":"严禁","場內":"场内","藍莓":"蓝莓","包裝":"包装","注意事項":"注意事项","導航":"导航","影片":"视频","洗手間":"洗手间","關燈":"关灯","車":"车","經理場":"经理场","離場":"离场","開除":"解雇","員工":"员工","資訊":"信息","壞果":"坏果","爛果":"烂果","標準":"标准","紅/綠果":"红/绿果","採摘":"采摘","工作守則":"工作规则","管理層":"管理层","電子煙":"电子烟","太陽眼鏡":"太阳眼镜","週一":"周一","星期一":"星期一","下週一":"下周一","繁體中文":"繁体中文"
   },
   ja: {
+    "🚹 男士如廁注意：小便時請對準馬桶，嚴禁尿在地上或馬桶外。如不慎濺出，請立即清潔，保持洗手間衛生。":"🚹 男性の方へ：排尿時は便器の中を狙い、床や便器の外に尿をこぼさないでください。飛び散った場合はすぐに清掃し、トイレを清潔に保ってください。",
     "🚽 廁紙及洗手間清潔：使用後請沖走廁紙，或放入垃圾桶；不可把廁紙、紙筒或垃圾丟在地上。使用完畢請保持馬桶及地面清潔。":"🚽 トイレットペーパーと清掃：使用済みの紙は流すかゴミ箱に入れてください。紙や芯、ゴミを床に捨てないでください。使用後は便器と床を清潔に保ってください。","⚠️ 嚴禁站在馬桶或馬桶座上蹲廁：坐式馬桶應坐著使用。站上去容易滑倒、失去平衡，馬桶或座板也可能破裂，造成割傷、跌傷及嚴重受傷。":"⚠️ 便器や便座の上に立ったりしゃがんだりしないでください。洋式便器は座って使用してください。滑って転倒したり、便器や便座が破損して切り傷や重大なけがをする危険があります。","📸 洗手間不合格清潔示範":"📸 不衛生なトイレの例",
     "💧 飲水地區":"💧 飲料水エリア","只供飲用，嚴禁用來清潔雙手！請保持飲水桶及出水口清潔。":"飲用専用。手洗い禁止！飲料水容器と注ぎ口を清潔に保ってください。","📸 飲水地區實拍":"📸 飲料水エリアの写真",
     "🧼 清潔雙手地區":"🧼 手洗い場","只供清潔雙手，嚴禁飲用！請只使用經確認安全的洗手用水。":"手洗い専用、飲用禁止！手洗いに安全であることが確認された水のみ使用してください。","📸 清潔雙手地區實拍":"📸 手洗い場の写真",
@@ -200,6 +203,7 @@ const FARM_TRANSLATIONS = {
     "請嚴格遵守農場守則 • 違規者將面臨即時離場處分":"農場のルールを必ず守ってください • 違反した場合、直ちに退場を求められることがあります"
   },
   ko: {
+    "🚹 男士如廁注意：小便時請對準馬桶，嚴禁尿在地上或馬桶外。如不慎濺出，請立即清潔，保持洗手間衛生。":"🚹 남성 화장실 이용 안내: 소변을 볼 때 변기 안을 정확히 조준하고 바닥이나 변기 밖에 소변을 보지 마세요. 튄 경우 즉시 닦아 화장실을 청결하게 유지하세요.",
     "🚽 廁紙及洗手間清潔：使用後請沖走廁紙，或放入垃圾桶；不可把廁紙、紙筒或垃圾丟在地上。使用完畢請保持馬桶及地面清潔。":"🚽 화장지 및 화장실 청결: 사용한 화장지는 물에 내리거나 쓰레기통에 버리세요. 화장지, 휴지심 또는 쓰레기를 바닥에 버리지 마세요. 사용 후 변기와 바닥을 깨끗하게 유지하세요.","⚠️ 嚴禁站在馬桶或馬桶座上蹲廁：坐式馬桶應坐著使用。站上去容易滑倒、失去平衡，馬桶或座板也可能破裂，造成割傷、跌傷及嚴重受傷。":"⚠️ 변기나 변기 시트 위에 올라서거나 쪼그려 앉지 마세요. 좌변기는 앉아서 사용하세요. 미끄러지거나 균형을 잃고 변기 또는 시트가 파손되어 베임, 낙상 및 심각한 부상을 입을 수 있습니다.","📸 洗手間不合格清潔示範":"📸 불결한 화장실의 예",
     "💧 飲水地區":"💧 식수 구역","只供飲用，嚴禁用來清潔雙手！請保持飲水桶及出水口清潔。":"음용 전용, 손 씻기 금지! 식수통과 출수구를 청결하게 유지하세요.","📸 飲水地區實拍":"📸 식수 구역 실제 사진",
     "🧼 清潔雙手地區":"🧼 손 씻는 구역","只供清潔雙手，嚴禁飲用！請只使用經確認安全的洗手用水。":"손 씻기 전용, 음용 금지! 손 씻기에 안전하다고 확인된 물만 사용하세요.","📸 清潔雙手地區實拍":"📸 손 씻는 구역 실제 사진",
