@@ -409,6 +409,8 @@ function translateTextNodes(root, map) {
   }
 }
 
+for (const [lang, blocks] of Object.entries({"zh-CN":{"rule-8":"<strong>手套规格：</strong>采果时禁止佩戴手套（包括一次性手套、园艺手套及任何其他手套）。只允许使用布料保护套，且<span class=\"highlight\">必须完全露出所有五根手指（包括拇指）</span>，不能只露出指尖。","glove-gallery-title":"❌ 以下三张图片均为禁止使用的示范","glove-caption-1":"❌ 禁止使用 1","glove-caption-2":"❌ 禁止使用 2","glove-caption-3":"❌ 禁止使用 3"},"en":{"rule-8":"<strong>Glove requirements:</strong> No gloves may be worn while picking, including disposable gloves, gardening gloves and any other gloves. Only fabric protective sleeves are allowed, and <span class=\"highlight\">all five fingers (including the thumb) must be completely exposed</span>, not just the fingertips.","glove-gallery-title":"❌ All three examples below are prohibited","glove-caption-1":"❌ Not allowed 1","glove-caption-2":"❌ Not allowed 2","glove-caption-3":"❌ Not allowed 3"},"ja":{"rule-8":"<strong>手袋の規定：</strong>収穫時は使い捨て手袋、園芸用手袋など、すべての手袋の着用を禁止します。布製の保護カバーのみ使用でき、<span class=\"highlight\">親指を含む5本の指を完全に露出</span>させてください。指先だけの露出は不可です。","glove-gallery-title":"❌ 以下の3枚はすべて使用禁止の例です","glove-caption-1":"❌ 使用禁止 1","glove-caption-2":"❌ 使用禁止 2","glove-caption-3":"❌ 使用禁止 3"},"ko":{"rule-8":"<strong>장갑 규정:</strong> 수확 중에는 일회용 장갑, 원예용 장갑 등 모든 장갑의 착용을 금지합니다. 천 소재 보호 커버만 사용할 수 있으며 <span class=\"highlight\">엄지를 포함한 다섯 손가락 전체가 완전히 드러나야 합니다</span>. 손끝만 드러나는 것은 허용되지 않습니다.","glove-gallery-title":"❌ 아래 세 사진은 모두 사용 금지 사례입니다","glove-caption-1":"❌ 사용 금지 1","glove-caption-2":"❌ 사용 금지 2","glove-caption-3":"❌ 사용 금지 3"}})) { Object.assign(FARM_BLOCK_TRANSLATIONS[lang] ||= {}, blocks); }
+
 function applyFarmLanguage(language) {
   if(window.__leaveSubmitting)return;
   const map=FARM_TRANSLATIONS[language] || {};
